@@ -17,18 +17,17 @@
 <table>
   <tr>
     <td width="64%" valign="top">
-
-- 🎓 **3rd-Year BE CSE (AI & ML)** student at MGM College of Engineering & Technology (Mumbai University)
-- 🚀 Building **AI/ML & full-stack systems** — crowd intelligence platforms, edge perception pipelines, voice assistants, and scam detectors
-- 🏆 Competing in national hackathons — **Smart India Hackathon (SIH) 2026**, **Bharatiya Antariksh Hackathon**, **Solution Challenge**, and **AMD Slingshot**
-- 🌱 Currently exploring **Computer Vision, Deep Learning, DSA**, and learning **German**
-- ⚡ **Fun fact:** I build a new AI project almost every month
-- 📫 Open to **AI/ML internships and hackathon collaborations** — reach me on LinkedIn or email
-
-<blockquote>
-  <em>"The more varieties of different kinds of notations are still useful — don't only read the people who code like you."</em> — Donald Knuth
-</blockquote>
-
+      <ul>
+        <li>🎓 <b>3rd-Year BE CSE (AI & ML)</b> student at MGM College of Engineering & Technology (Mumbai University)</li>
+        <li>🚀 Building <b>AI/ML & full-stack systems</b> — crowd intelligence platforms, edge perception pipelines, voice assistants, and scam detectors</li>
+        <li>🏆 Competing in national hackathons — <b>Smart India Hackathon (SIH) 2026</b>, <b>Bharatiya Antariksh Hackathon</b>, <b>Solution Challenge</b>, and <b>AMD Slingshot</b></li>
+        <li>🌱 Currently exploring <b>Computer Vision, Deep Learning, DSA</b>, and learning <b>German</b></li>
+        <li>⚡ <b>Fun fact:</b> I build a new AI project almost every month</li>
+        <li>📫 Open to <b>AI/ML internships and hackathon collaborations</b> — reach me on LinkedIn or email</li>
+      </ul>
+      <blockquote>
+        <em>"The more varieties of different kinds of notations are still useful — don't only read the people who code like you."</em> — Donald Knuth
+      </blockquote>
     </td>
     <td width="36%" align="center" valign="middle">
       <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation" width="100%" />
@@ -60,12 +59,7 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Alphaa1556&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alphaa1556&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="170" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Alphaa1556&theme=tokyonight&hide_border=true&background=0D1117" />
+  <img src="https://streak-stats.demolab.com?user=Alphaa1556&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </p>
 
 ---
