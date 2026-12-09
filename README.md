@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Yash Khanavkar Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/Alphaa1556/Alphaa1556/main/assets/banner.png" alt="Yash Khanavkar Banner" width="100%" />
 </p>
+
 
 <h2 align="center">Hey there, I'm Yash Khanavkar 👋</h2>
 
