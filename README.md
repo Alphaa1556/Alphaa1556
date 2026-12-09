@@ -1,13 +1,13 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Alphaa1556/Alphaa1556/main/assets/banner.png" alt="Yash Khanavkar Banner" width="100%" />
-</p>
+<img width="2986" height="1280" alt="banner png" src="https://github.com/user-attachments/assets/7a58ff2b-465d-434f-a09d-d90af70a4943" />
+
 
 
 <h2 align="center">Hey there, I'm Yash Khanavkar 👋</h2>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=3rd-Year+BE+CSE+(AI+%26+ML)+Student+%40+MGMCET;Building+Computer+Vision+%26+Applied+ML+Systems;Technical+Core+Member+%40+GDG+MGMCET;Campus+Mantri+%40+GeeksforGeeks" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=BE+CSE+(AI+%26+ML)+Student+%40+MumbaiUniversity;Building+Computer+Vision+%26+Applied+ML+Systems;"
+      alt="Typing SVG" />
   </a>
 </p>
 
