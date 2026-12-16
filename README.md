@@ -1,8 +1,5 @@
 <img width="2986" height="1118" alt="banner png" src="https://github.com/user-attachments/assets/65e16556-31a1-410a-8427-c0e280333f10" />
 
-
-
-
 <h2 align="center">Hey there, I'm Yash Khanavkar 👋</h2>
 
 <p align="center">
@@ -62,6 +59,11 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Alphaa1556&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Alphaa1556&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=false" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alphaa1556&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=6" height="165" alt="Top Languages" />
 </p>
 
 ---
